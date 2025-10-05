@@ -1,0 +1,1 @@
+python3 bruteforce_tester.py --target "http://127.0.0.1:5000/login" --attempts 1000 --threads 10 --delay 0.1 --proxy-file proxies.txt --stop-on-success --out-csv results.csv --email-field email --password-field password
